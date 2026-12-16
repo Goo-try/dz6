@@ -6,4 +6,10 @@
     </style>
 
     <style name="Theme.Dz6" parent="Base.Theme.Dz6" />
+
+    <style name="Theme.Dz6.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Dz6</item>
+    </style>
 </resources>
